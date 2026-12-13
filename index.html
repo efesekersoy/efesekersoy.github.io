@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pencere</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #008080;
+      font-family: Arial, sans-serif;
+    }
+    .pencere {
+      width: 90%;
+      max-width: 600px;
+      background: #c0c0c0;
+      border: 2px solid #fff;
+      border-right-color: #404040;
+      border-bottom-color: #404040;
+      box-shadow: 6px 6px 0 rgba(0,0,0,.4);
+    }
+    .baslik {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(90deg, #000080, #1084d0);
+      color: #fff;
+      padding: 4px 6px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    .kapat {
+      width: 22px;
+      height: 22px;
+      background: #c0c0c0;
+      color: #000;
+      border: 2px solid #fff;
+      border-right-color: #404040;
+      border-bottom-color: #404040;
+      text-align: center;
+      line-height: 18px;
+      font-size: 14px;
+      cursor: default;
+    }
+    .icerik { padding: 10px; }
+    .icerik img {
+      width: 100%;
+      display: block;
+      border: 2px solid #404040;
+      border-right-color: #fff;
+      border-bottom-color: #fff;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="pencere">
+    <div class="baslik">
+      <span>Fotoğraf</span>
+      <div class="kapat">X</div>
+    </div>
+    <div class="icerik">
+      <a href="https://www.pornhub.com/">
+        <img src="foto.jpg" alt="Fotoğraf">
+      </a>
+    </div>
+  </div>
+</body>
+</html>
